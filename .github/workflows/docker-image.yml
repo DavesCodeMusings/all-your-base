@@ -47,5 +47,3 @@ jobs:
                       ghcr.io/davescodemusings/all-your-base:x86
                       davescodemusings/all-your-base:arm64
                       ghcr.io/davescodemusings/all-your-base:arm64
-                      davescodemusings/all-your-base:armv7
-                      ghcr.io/davescodemusings/all-your-base:armv7
